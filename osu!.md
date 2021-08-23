@@ -1,5 +1,3 @@
-# **osu!:**
-
 osu! features are ***only*** usable if the member has linked an osu profile.
 
 The bot updates user data roughly every 30 seconds if discord says you're playing osu!, otherwise it updates user data roughly every 10 minutes.
@@ -67,6 +65,8 @@ Display your or another member's most recent score.
 Usage: ```!osu top [member] <sort_by>```
 
 By default displays your or the selected member's 5 highest rated plays sorted by PP. Alternative sorting methods are "oldest", "newest", "combo", "score" and "acc".
+
+The first time you use either of these settings, the bot may be slow if the beatmaps aren't cached, however it should be quick after the first run.
 
 ![top command example](https://cdn.discordapp.com/attachments/204047729503109121/879137679290298398/unknown.png)
 
