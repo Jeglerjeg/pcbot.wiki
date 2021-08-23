@@ -1,0 +1,92 @@
+# **osu!:**
+
+osu! features are ***only*** usable if the member has linked an osu profile.
+
+The bot updates user data roughly every 30 seconds if discord says you're playing osu!, otherwise it updates user data roughly every 10 minutes.
+
+In order for the bot to post automatic score/map updates, a server admin has to use ```!osu config scores [channels]``` and ```!osu config maps [channels]``` to set which channels to update in.
+
+To link an account, use ```!osu link <username>```, and to unlink it again use ```!osu unlink```. 
+
+By default, your mode will be set to whatever your default mode is on the website. To change this, you can use ```!osu gamemode <mode>```.
+
+**osu! command:**
+
+Usage: ```!osu [member] [mode]```
+
+Posts a generated signature of the osu! profile of yourself or the specified member. Mode can be specified to generate signature for a different mode than the user's default.
+
+![osu! signature example](https://cdn.discordapp.com/attachments/204047729503109121/879131945546694696/unknown.png)
+
+**Automatic best score notifications:**
+
+If score update channels are set, the bot can post new top100 PP scores users set.
+
+By default the bot mentions users in their primary server when the score is posted. This can be disabled by setting ```!osu notify nomention```.
+
+Other notify modes are ```full, minimal, pp, off```.
+
+![best notification example](https://cdn.discordapp.com/attachments/204047729503109121/879135770399629362/unknown.png)
+
+**Automatic top 50 map leaderboard notifications:**
+
+If score update channels are set, the bot can post top50 leaderboard scores for members. It can be explicitly opted in or out from by using ```!osu leaderboard_notifications on/off```.
+
+![leaderboard notification example](https://cdn.discordapp.com/attachments/204047729503109121/879132373994840155/unknown.png)
+
+
+**Automatic map update notifications:**
+
+If map update channels are set, the bot will post map updates.
+
+The formatting for posts are the same as the mapinfo command.
+
+
+**osu! score command:**
+
+Usage:
+```!score [member] <url> +<mods>```
+
+Display your own or the member's score on a beatmap. Add mods to simulate the beatmap score with those mods. If URL is not provided it searches the last 10 messages for a URL.
+
+Due to limitations with the new osu!api, only the score with the highest total score can be displayed.
+
+
+![Score command example](https://cdn.discordapp.com/attachments/204047729503109121/879130877601407037/unknown.png)
+
+**osu! recent command:**
+
+Usage: ```!osu recent [member]```
+
+Display your or another member's most recent score.
+
+![recent command example](https://cdn.discordapp.com/attachments/204047729503109121/879138789883248650/unknown.png)
+
+**osu! top command:**
+
+Usage: ```!osu top [member] <sort_by>```
+
+By default displays your or the selected member's 5 highest rated plays sorted by PP. Alternative sorting methods are "oldest", "newest", "combo", "score" and "acc".
+
+![top command example](https://cdn.discordapp.com/attachments/204047729503109121/879137679290298398/unknown.png)
+
+**osu! render command:**
+
+Usage: ```!osu render <replay>```
+
+Render a replay using https://ordr.issou.best/. The command accepts either a URL or an uploaded file.
+You can only render a replay every 5 minutes.
+
+**osu! mapinfo command:**
+
+Usage: ```!osu mapinfo <beatmap_url>```
+
+Display beatmap information.
+
+Single difficulty:
+
+![single difficulty map example](https://cdn.discordapp.com/attachments/204047729503109121/879137271956246628/unknown.png)
+
+Multiple difficulties:
+
+![multiple difficulty map example](https://cdn.discordapp.com/attachments/204047729503109121/879137382258077726/unknown.png)
