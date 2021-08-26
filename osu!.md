@@ -2,7 +2,7 @@ osu! features are ***only*** usable if the member has linked an osu profile.
 
 The bot updates user data roughly every 30 seconds if discord says you're playing osu!, otherwise it updates user data roughly every 10 minutes.
 
-In order for the bot to post automatic score/map updates, a server admin has to use ```!osu config scores [channels]``` and ```!osu config maps [channels]``` to set which channels to update in.
+In order for the bot to post automatic score/map updates, someone with manage server permissions has to use ```!osu config scores [channels]``` and ```!osu config maps [channels]``` to set which channels to update in.
 
 To link an account, use ```!osu link <username>```, and to unlink it again use ```!osu unlink```. 
 
@@ -16,6 +16,14 @@ Posts a generated signature of the osu! profile of yourself or the specified mem
 
 ![osu! signature example](https://cdn.discordapp.com/attachments/204047729503109121/879131945546694696/unknown.png)
 
+**osu! info command:**
+
+Usage: ```!osu info [member]```
+
+If you have issues with the bot, such as automatic scores not posting, you can use the info command to get some useful information and when the bot last updated your osu data.
+
+![osu! info example](https://cdn.discordapp.com/attachments/204047729503109121/880403654862053417/unknown.png)
+
 **Automatic best score notifications:**
 
 If score update channels are set, the bot can post new top100 PP scores users set.
@@ -28,7 +36,7 @@ Other notify modes are ```full, minimal, pp, off```.
 
 **Automatic top 50 map leaderboard notifications:**
 
-If score update channels are set, the bot can post top50 leaderboard scores for members. It can be explicitly opted in or out from by using ```!osu leaderboard_notifications on/off```.
+If score update channels are set, the bot can post top50 leaderboard scores for members. Currently opt-out, but maybe become opt-in in the future. It can be opted in or out from by using ```!osu leaderboard_notifications on/off```.
 
 ![leaderboard notification example](https://cdn.discordapp.com/attachments/204047729503109121/879132373994840155/unknown.png)
 
