@@ -24,6 +24,32 @@ If you have issues with the bot, such as automatic scores not posting, you can u
 
 ![osu! info example](https://cdn.discordapp.com/attachments/204047729503109121/880403654862053417/unknown.png)
 
+
+**osu! score command:**
+
+Usage:
+```!score [member] <url> +<mods>```
+
+Display your own or the member's score on a beatmap. Add mods to simulate the beatmap score with those mods. If URL is not provided it searches the last 10 messages for a URL.
+
+Due to limitations with the new osu!api, only the score with the highest total score can be displayed.
+
+osu!standard score:
+
+![osu!std score command example](https://cdn.discordapp.com/attachments/204047729503109121/879130877601407037/unknown.png)
+
+osu!catch score:
+
+![osu!catch score command example](https://cdn.discordapp.com/attachments/204047729503109121/890767326151061594/unknown.png)
+
+osu!mania score:
+
+![osu!mania score command example](https://cdn.discordapp.com/attachments/204047729503109121/890767634570834000/unknown.png)
+
+osu!taiko score:
+
+![osu!taiko score command example](https://cdn.discordapp.com/attachments/204047729503109121/890767811025186897/unknown.png)
+
 **Automatic best score notifications:**
 
 If score update channels are set, the bot can post new top100 PP scores users set.
@@ -47,18 +73,6 @@ If map update channels are set, the bot will post map updates.
 
 The formatting for posts are the same as the mapinfo command.
 
-
-**osu! score command:**
-
-Usage:
-```!score [member] <url> +<mods>```
-
-Display your own or the member's score on a beatmap. Add mods to simulate the beatmap score with those mods. If URL is not provided it searches the last 10 messages for a URL.
-
-Due to limitations with the new osu!api, only the score with the highest total score can be displayed.
-
-
-![Score command example](https://cdn.discordapp.com/attachments/204047729503109121/879130877601407037/unknown.png)
 
 **osu! recent command:**
 
@@ -93,8 +107,8 @@ Display beatmap information.
 
 Single difficulty:
 
-![single difficulty map example](https://cdn.discordapp.com/attachments/204047729503109121/879137271956246628/unknown.png)
+![single difficulty map example](https://cdn.discordapp.com/attachments/204047729503109121/890766365718368256/unknown.png)
 
 Multiple difficulties:
 
-![multiple difficulty map example](https://cdn.discordapp.com/attachments/204047729503109121/879137382258077726/unknown.png)
+![multiple difficulty map example](https://cdn.discordapp.com/attachments/204047729503109121/890766447339524107/unknown.png)
