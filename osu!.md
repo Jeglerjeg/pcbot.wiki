@@ -6,7 +6,7 @@ In order for the bot to post automatic score/map updates, someone with manage se
 
 To link an account, use ```!osu link <username>```, and to unlink it again use ```!osu unlink```. 
 
-By default, your mode will be set to whatever your default mode is on the website. To change this, you can use ```!osu gamemode <mode>```.
+By default, your mode will be set to your default mode on the website. To change this, you can use ```!osu gamemode <mode>```.
 
 **osu! command:**
 
@@ -52,7 +52,7 @@ osu!taiko score:
 
 **Automatic best score notifications:**
 
-If score update channels are set, the bot can post new top100 PP scores users set.
+If score update channels are set, the bot can post new PP scores users set. The current PP gain threshold for a score to be posted is 0.5pp.
 
 By default the bot mentions users in their primary server when the score is posted. This can be disabled by setting ```!osu notify nomention```.
 
@@ -62,7 +62,7 @@ Other notify modes are ```full, minimal, pp, off```.
 
 **Automatic top 50 map leaderboard notifications:**
 
-If score update channels are set, the bot can post top50 leaderboard scores for members. Currently opt-out, but maybe become opt-in in the future. It can be opted in or out from by using ```!osu leaderboard_notifications on/off```.
+If score update channels are set, the bot can post top50 leaderboard scores for members. The feature is currently opt-in, and can be enabled (or disabled) by using ```!osu leaderboard_notifications on/off```.
 
 ![leaderboard notification example](https://cdn.discordapp.com/attachments/204047729503109121/879132373994840155/unknown.png)
 
@@ -96,7 +96,7 @@ May take a long time to process on first run if beatmaps aren't cached, but subs
 
 Usage: ```!osu render <replay>```
 
-Render a replay using https://ordr.issou.best/. The command accepts either a URL or an uploaded file.
+Render a replay using [o!rdr](https://ordr.issou.best/). The command accepts either a URL or an uploaded file.
 You can only render a replay every 5 minutes.
 
 **osu! mapinfo command:**
